@@ -1,0 +1,22 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build & Framework Outputs
+frontend/dist/
+.vercel/
+
+# Environment Variables & Secrets
+.env
+frontend/.env
+backend/.env
+
+# Local Database
+backend/db.sqlite3
+
+# OS / Editor
+.DS_Store
+Thumbs.db
